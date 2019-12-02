@@ -9,3 +9,5 @@ Do the Career Assignments IN WEEK ONE.
 Find a meet-up that is my niche.
 
 CSS note: put * {box-sizing: border-box;} tomorrow
+
+what is iTerm?
