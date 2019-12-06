@@ -1,3 +1,11 @@
+## From Node.js Reading
+
+Node.js can be used to create servers with JavaScript. Heroku is a cloud Platform as a Service (PaaS) to facilitate the hosting of these servers.
+
+Once the server is deployed, anyone on a browser could reference my computer's IP address and port number to see the contents of my server's page.
+
+## From Heroku Set Up
+
 **After Intro and Set Up,**
 
 Get sample code with a git clone, mine is in my _~/codefellows/301/heroku/_
