@@ -1,6 +1,9 @@
 ## SQL CODE CONCEPT NOTES
 - to review for syntax
- 
+- formatting better in edit mode
+- check out http://www.cheat-sheets.org/sites/sql.su/
+- In general and in my opinionb, SQL is a language for manipulating, creating, removing and querying large amounts of data and its relations with each other
+
 ### BASIC QUERY CONCEPTS
 
 SELECT column, another_column, …
