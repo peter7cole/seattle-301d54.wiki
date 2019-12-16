@@ -7,15 +7,15 @@
 * This is the server.js block example for injecting text in with EJS
 
 `app.get('/', function(request, response) {`
-\n
+-
 `--response.render('index', {`
-\n
+-
 `----foo: ['bar','']`
-\n
+-
 `--});>`
-\n
+-
 `});`
-\n
+-
 * This is the server.js block example for injecting an array in with EJS
 
 In server.js:
