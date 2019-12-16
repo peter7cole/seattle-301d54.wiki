@@ -6,41 +6,41 @@
 
 * This is the server.js block example for injecting text in with EJS
 
-app.get('/', function(request, response) {
---response.render('index', {
-----foo: ['bar','']
---});
-});
+> app.get('/', function(request, response) {
+> --response.render('index', {
+> ----foo: ['bar','']
+> --});>
+> });
 
 * This is the server.js block example for injecting an array in with EJS
 
 In server.js:
 
-app.get('/', function(request, response) {
---response.render('index', {
-----people: [
-------{ name: 'dave' },
-------{ name: 'jerry' }
-----]
---});
-});
+> app.get('/', function(request, response) {
+> --response.render('index', {
+> ----people: [
+> ------{ name: 'dave' },
+> ------{ name: 'jerry' }
+> ----]
+> --});
+> });
 
 In index.ejs:
 
-<ul>
---<% for (let person of people) { %>
---<li><%= person.name %></li>
---<% } %>
-</ul>
+> <ul>
+> --<% for (let person of people) { %>
+> --<li><%= person.name %></li>
+> --<% } %>
+> </ul>
 
 * This is the index.ejs block example for using if/else with EJS
 
-<ul>
---<% for (let person of people) { %>
-----<% if(person.name === 'dave') { %>
-------<li>This is definitely <%= person.name %></li>
-----<% } else { %>
-------<li>This is definitely  <%= person.name %></li>
-----<% } %>
---<% } %>
-</ul>
+> <ul>
+> --<% for (let person of people) { %>
+> ----<% if(person.name === 'dave') { %>
+> ------<li>This is definitely <%= person.name %></li>
+> ----<% } else { %>
+> ------<li>This is definitely  <%= person.name %></li>
+> ----<% } %>
+> --<% } %>
+> </ul>
