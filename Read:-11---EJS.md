@@ -38,7 +38,9 @@ In index.ejs:
 <ul>
 --<% for (let person of people) { %>
 ----<% if(person.name === 'dave') { %>
-------<li>This is def dave</li>
-----<%
+------<li>This is definitely <%= person.name %></li>
+----<% } else { %>
+------<li>This is definitely  <%= person.name %></li>
+----<% } %>
 --<% } %>
 </ul>
