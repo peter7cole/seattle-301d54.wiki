@@ -9,8 +9,11 @@
 `app.get('/', function(request, response) {`
 
 `--response.render('index', {`
+
 `----foo: ['bar','']`
+
 `--});>`
+
 `});`
 
 * This is the server.js block example for injecting an array in with EJS
