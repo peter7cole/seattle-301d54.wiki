@@ -7,6 +7,7 @@
 * This is the server.js block example for injecting text in with EJS
 
 > app.get('/', function(request, response) {
+
 > --response.render('index', {
 > ----foo: ['bar','']
 > --});>
@@ -17,12 +18,19 @@
 In server.js:
 
 > app.get('/', function(request, response) {
+
 > --response.render('index', {
+
 > ----people: [
+
 > ------{ name: 'dave' },
+
 > ------{ name: 'jerry' }
+
 > ----]
+
 > --});
+
 > });
 
 In index.ejs:
