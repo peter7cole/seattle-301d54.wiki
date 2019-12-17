@@ -6,9 +6,9 @@ These are great for nav bars across web pages, list items pulled from the same o
 
 For example,
 
-`<!-- views/home.ejs -->`
-    `<!DOCTYPE html>`
-    `<html>`
+`<!-- views/home.ejs -->` . 
+    `<!DOCTYPE html>` . 
+    `<html>` . 
     `<head>`
         `<meta charset="utf-8">`
         `<title>Node.js Blog</title>`
