@@ -6,11 +6,11 @@ These are great for nav bars across web pages, list items pulled from the same o
 
 For example,
 
-`<!-- views/home.ejs -->` . 
-    `<!DOCTYPE html>` . 
-    `<html>` . 
-    `<head>`
-        `<meta charset="utf-8">`
+`<!-- views/home.ejs -->`  
+    `<!DOCTYPE html>`  
+    `<html>`  
+    `<head>`  
+        `<meta charset="utf-8">`  
         `<title>Node.js Blog</title>`
         `<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">`
         `<style>`
