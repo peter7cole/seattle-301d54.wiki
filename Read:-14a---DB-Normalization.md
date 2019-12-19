@@ -9,3 +9,5 @@
   * Second Normal Form – The table is in first normal form and all the columns depend on the table’s primary key.
 
   * Third Normal Form – the table is in second normal form and all of its columns are not transitively dependent on the primary key
+
+`Tutorials: https://www.essentialsql.com/category/learn-sqlite/`
