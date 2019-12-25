@@ -30,3 +30,6 @@ Flexbox
 
 8. See more at
 * https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+
+9. Templating at
+* https://tutorialzine.com/2015/01/learn-handlebars-in-10-minutes
